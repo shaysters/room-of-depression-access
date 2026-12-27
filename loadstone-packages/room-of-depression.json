@@ -1,0 +1,25 @@
+{
+  "manifestVersion": 1,
+  "kind": "game",
+  "id": "room-of-depression",
+  "name": "Room of Depression",
+  "detect": {
+    "steam": [
+      {
+        "appId": 2056340,
+        "dirName": "Room of Depression"
+      },
+      {
+        "appId": 2077760,
+        "dirName": "RoomOfDepressionDemo",
+        "name": "demo"
+      }
+    ],
+    "markers": [
+      "Room of Depression.exe"
+    ]
+  },
+  "userData": {
+    "windows": "${localLow}/firepillar2/Room of Depression"
+  }
+}
