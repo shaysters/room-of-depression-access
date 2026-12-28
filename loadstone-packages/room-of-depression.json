@@ -15,6 +15,10 @@
         "name": "demo"
       }
     ],
+    "standalone": {
+      "searchDownloads": true,
+      "searchStores": true
+    },
     "markers": [
       "Room of Depression.exe"
     ]

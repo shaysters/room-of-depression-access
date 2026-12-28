@@ -22,7 +22,7 @@ The whole game can be played from start to finish. The mod is new, and so far it
 
 1. Close the game if it's running.
 2. Download **RoomOfDepressionAccessInstaller.exe** from the [latest release](https://github.com/shaysters/room-of-depression-access/releases/latest).
-3. Run it. It finds Steam copies by itself. If you have both the full game and the demo, each needs its own install. For a copy from somewhere else, use the Browse button next to the game folder and choose the folder that contains `Room of Depression.exe`.
+3. Run it. It finds the game by itself, from Steam, the itch app, Epic, GOG, the Xbox app or another store, and also if you unpacked it in your Downloads, Desktop or Documents folder or in a folder called Games. If you have both the full game and the demo, each needs its own install. If it doesn't find your copy, use the Browse button next to the game folder and choose the folder that contains `Room of Depression.exe`.
 4. Choose **Install**.
 5. Start the game as usual. The first start takes longer and is silent for a while, because the mod loader, BepInEx, prepares its files once. It needs the internet for that. It took about 25 seconds on the PC it was tested on, and can take a few minutes on a slower one. Then you hear "Room of Depression Access", its version, and "Press h for help". Later starts are quick.
 
