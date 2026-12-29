@@ -89,7 +89,13 @@ All of these keys are on laptop keyboards too.
 
 ## Settings
 
-Press **m**. Up and Down move. Left and Right change a setting. **m** or Escape closes the list. Changes are saved immediately.
+Press **m** to open the settings.
+
+- Up and Down: move.
+- Left and Right: change a setting.
+- **m** or Escape: close the list.
+
+Changes are saved immediately.
 
 - **Read lines that are already voiced** (off): your screen reader also reads the lines the actor speaks.
 - **Picture descriptions** (on): describes new pictures by themselves. v always works.
@@ -103,7 +109,13 @@ The game's text can be read in all 12 languages the game has. The mod's own word
 
 ## Sound glossary
 
-The mod makes a few short sounds of its own. To hear them, press **m**, go to **Sound glossary** and press Enter. Up and Down go through the sounds: each one is played the way it comes in the game, and you hear what it means. Enter plays it again. Escape goes back to the settings. The game's own sounds and music aren't in the list.
+The mod makes a few short sounds of its own. To hear them, press **m**, go to **Sound glossary** and press Enter.
+
+- Up and Down: go through the sounds. Each one is played the way it comes in the game, and you hear what it means.
+- Enter: play it again.
+- Escape: go back to the settings.
+
+The game's own sounds and music aren't in the list.
 
 | Sound | What it means |
 |---|---|
